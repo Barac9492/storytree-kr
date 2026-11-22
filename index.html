@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이야기나무 | 카카오톡으로 가족 이야기 남기기</title>
+<style>
+  :root { --bg: #faf7f2; --text: #2c2416; --accent: #2d5a27; --card: #fff; --muted: #6b5e4f; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { background: var(--accent); color: white; padding: 1.2rem 1.5rem; }
+  header h1 { margin: 0; font-size: 1.6rem; }
+  header p { margin: 0.3rem 0 0; opacity: 0.9; font-size: 0.95rem; }
+  .container { max-width: 880px; margin: 0 auto; padding: 1.5rem; }
+  .hero { background: white; border-radius: 16px; padding: 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .hero h2 { margin-top: 0; }
+  .steps { display: grid; gap: 1rem; margin: 1.5rem 0; }
+  .step { display: flex; gap: 1rem; align-items: flex-start; }
+  .step-num { background: var(--accent); color: white; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; flex-shrink: 0; }
+  .library { display: grid; gap: 1rem; }
+  .story { background: var(--card); border-radius: 12px; padding: 1.2rem; box-shadow: 0 1px 6px rgba(0,0,0,0.05); border-left: 4px solid var(--accent); }
+  .story h3 { margin: 0 0 0.4rem; }
+  .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 0.5rem; }
+  .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.6rem; }
+  .tag { background: #e8f0e6; color: var(--accent); padding: 0.15rem 0.5rem; border-radius: 999px; font-size: 0.75rem; }
+  .upload { background: white; border: 2px dashed #c5d4c2; border-radius: 12px; padding: 2rem; text-align: center; margin: 1.5rem 0; }
+  button { background: var(--accent); color: white; border: none; padding: 0.7rem 1.4rem; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+  button:hover { opacity: 0.9; }
+  .note { background: #fff8e6; border-radius: 8px; padding: 1rem; font-size: 0.9rem; color: #5a4a2a; margin-top: 1rem; }
+  footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>이야기나무</h1>
+    <p>카카오톡 음성메시지로 할머니·할아버지 이야기를 남기는 가장 쉬운 방법</p>
+  </div>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <h2>앱 설치 없이, 그냥 카카오톡에 말만 하면 됩니다</h2>
+    <p>할머니가 카카오톡으로 음성 메시지를 보내면 AI가 받아 적고, 정리하고, 가족 모두가 볼 수 있는 이야기로 만들어 드립니다.</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div>가족이 이야기나무를 만들고 할머니를 초대합니다.</div></div>
+      <div class="step"><div class="step-num">2</div><div>할머니는 평소처럼 카카오톡에 음성 메시지를 보냅니다. (사투리도 괜찮아요)</div></div>
+      <div class="step"><div class="step-num">3</div><div>AI가 받아 적고 제목·태그·요약을 붙여 가족 서재에 올려줍니다.</div></div>
+    </div>
+  </div>
+
+  <h2>가족 서재 (데모)</h2>
+  <div class="library" id="library">
+    <div class="story">
+      <h3>1960년대 부산 시장에서 팔던 생선</h3>
+      <div class="meta">할머니 · 2024.11.12 · 음성 4분 20초</div>
+      <p>그때는 새벽 4시에 일어나서 시장에 갔어. 고등어가 제일 잘 팔렸지. 손님이 흥정하면 한 마리 더 얹어주기도 하고… 지금은 다 슈퍼마켓에서 사지만, 그때 그 냄새는 아직도 기억이 나.</p>
+      <div class="tags"><span class="tag">어린시절</span><span class="tag">부산</span><span class="tag">시장</span></div>
+    </div>
+    <div class="story">
+      <h3>김치 담그는 비법</h3>
+      <div class="meta">할머니 · 2024.11.18 · 음성 6분 05초</div>
+      <p>배추는 소금물에 8시간 절여야 해. 고춧가루는 너무 많이 넣지 말고, 액젓은 꼭 들어가야 맛이 나지. 우리 집 김치는 항상 이웃들이 달라고 했어. 손주들한테도 꼭 전해주고 싶다.</p>
+      <div class="tags"><span class="tag">요리법</span><span class="tag">김치</span><span class="tag">명절</span></div>
+    </div>
+  </div>
+
+  <div class="upload">
+    <h3>새 이야기 보내기 (데모)</h3>
+    <p>실제로는 카카오톡 음성 메시지가 자동으로 들어옵니다.<br>지금은 버튼으로 시뮬레이션합니다.</p>
+    <button onclick="addDemoStory()">음성 메시지 도착 시뮬레이션</button>
+    <div class="note" id="status" style="display:none;"></div>
+  </div>
+</div>
+
+<footer>
+  이야기나무 · 한국형 가족 이야기 보존 실험 · VentureOracle 독립 프로젝트
+</footer>
+
+<script>
+function addDemoStory() {
+  const library = document.getElementById('library');
+  const status = document.getElementById('status');
+  status.style.display = 'block';
+  status.textContent = '카카오톡 음성 메시지 수신 중... AI가 받아 적고 정리하고 있습니다.';
+  
+  setTimeout(() => {
+    const stories = [
+      {title: "서울 올라온 첫날", meta: "할아버지 · 방금 · 음성 3분 12초", text: "1965년 봄에 서울로 왔어. 가방 하나 들고 청량리역에 내렸는데, 사람이 너무 많아서 어안이 벙벙했어. 그래도 일자리를 찾아 돌아다녔지.", tags: ["어린시절", "서울", "이주의 기억"]},
+      {title: "된장찌개 끓이는 순서", meta: "할머니 · 방금 · 음성 2분 45초", text: "먼저 멸치 육수를 내고, 된장을 체에 걸러 넣어야 해. 감자는 너무 익히지 말고, 마지막에 두부랑 호박을 넣어. 우리 집 비법이야.", tags: ["요리법", "된장", "일상"]}
+    ];
+    const s = stories[Math.floor(Math.random()*stories.length)];
+    const div = document.createElement('div');
+    div.className = 'story';
+    div.innerHTML = `<h3>${s.title}</h3><div class="meta">${s.meta}</div><p>${s.text}</p><div class="tags">${s.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>`;
+    library.prepend(div);
+    status.textContent = '이야기가 가족 서재에 추가되었습니다. 가족이 바로 볼 수 있습니다.';
+  }, 1800);
+}
+</script>
+</body>
+</html>
