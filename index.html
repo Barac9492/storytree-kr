@@ -191,6 +191,18 @@
   .status li.done { color: var(--accent); font-weight: 700; }
   .status li.now { color: #2c2416; }
 
+  /* 가이드 */
+  .guides { display: grid; gap: .8rem; }
+  .guide-card {
+    display: block; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 1.05rem 1.1rem; text-decoration: none; color: var(--text);
+  }
+  .guide-card:hover { border-color: #c8d8c4; box-shadow: 0 2px 10px rgba(44,36,22,.06); }
+  .guide-card .gk { color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .04em; }
+  .guide-card h3 { margin: .25rem 0 .3rem; font-size: 1rem; }
+  .guide-card p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.65; }
+  .guide-card .more { display: inline-block; margin-top: .55rem; font-size: .84rem; color: var(--accent); font-weight: 700; }
+
   /* 신뢰 */
   .trust { display: grid; gap: .8rem; }
   .trust-card { background: #fff; border-radius: 12px; padding: 1rem 1.05rem; border: 1px solid var(--line); }
@@ -229,6 +241,7 @@
     .flow-grid { grid-template-columns: 340px 1fr; align-items: center; gap: 1.6rem; }
     .steps { grid-template-columns: 1fr; }
     .trust { grid-template-columns: repeat(3, 1fr); }
+    .guides { grid-template-columns: repeat(3, 1fr); }
     .library { grid-template-columns: repeat(2, 1fr); }
     .library .story:first-child { grid-column: 1 / -1; }
     .pilot { padding: 2.2rem 2.4rem; }
@@ -282,6 +295,7 @@
     <nav aria-label="페이지 안에서">
       <a href="#how">어떻게 쓰나요</a>
       <a href="#library">가족 서재</a>
+      <a href="#guides">가이드</a>
       <a href="#pilot">파일럿 신청</a>
     </nav>
   </div>
@@ -416,6 +430,32 @@
           <li data-step="3">제목·태그·요약을 붙여 가족 서재에 올리는 중…</li>
         </ol>
       </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <p class="eyebrow">가족 기록 가이드</p>
+    <h2 id="guides-title">오늘 저녁, 부모님께 여쭐 첫 질문</h2>
+    <p class="lead">이야기나무를 쓰지 않더라도 바로 도움이 되는 글 세 편입니다. 질문 목록부터 녹음 세팅, 기일에 만드는 회고록까지 순서대로 정리했습니다.</p>
+    <div class="guides">
+      <a class="guide-card" href="/guides/parent-interview-50">
+        <span class="gk">질문 · 12분</span>
+        <h3>부모님 생애 인터뷰 질문 50선</h3>
+        <p>어린 시절부터 남기고 싶은 말까지, 다섯 주제로 나눈 질문과 되묻는 법. 한 번에 다 묻지 않아도 됩니다.</p>
+        <span class="more">질문 50개 보기 →</span>
+      </a>
+      <a class="guide-card" href="/guides/oral-biography-guide">
+        <span class="gk">녹음 · 11분</span>
+        <h3>구술 자서전, 녹음부터 한 권까지</h3>
+        <p>휴대폰 녹음 세팅 8단계, 부담 덜어 드리는 대화법, 사투리를 살려 원고를 만들고 인쇄하는 순서.</p>
+        <span class="more">녹음 가이드 보기 →</span>
+      </a>
+      <a class="guide-card" href="/guides/family-memorial-book">
+        <span class="gk">추모 · 10분</span>
+        <h3>추모예배·기일에 만드는 회고록</h3>
+        <p>가족의 기억을 모으는 세 가지 질문, 사진과 편지 엮기, 당일 30분 진행 순서와 보관 방법.</p>
+        <span class="more">회고록 가이드 보기 →</span>
+      </a>
     </div>
   </section>
 
