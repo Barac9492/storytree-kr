@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# AI crawlers / answer engines are welcome: this is a public product page.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://storytree-kr.vercel.app/sitemap.xml
