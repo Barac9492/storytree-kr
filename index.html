@@ -280,6 +280,45 @@
       "isPartOf": { "@id": "https://storytree-kr.vercel.app/#website" },
       "creator": { "@id": "https://www.ventureoracle.kr/about/ethan-cho#person" },
       "description": "앱 설치 없이 평소 쓰던 카카오톡에 말만 하면, AI가 사투리 그대로 받아 적고 가족만 보는 서재에 쌓아 주는 가족 이야기 보존 서비스."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://storytree-kr.vercel.app/#faq",
+      "isPartOf": { "@id": "https://storytree-kr.vercel.app/#website" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "어르신이 기계를 어려워하시면 어떡하죠?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "새로 배울 것이 없습니다. 평소 하시던 카카오톡 대화방에서 음성 메시지를 보내시면 됩니다. 초대는 자녀가 링크 하나로 보내 드리고, 처리 결과는 같은 대화방에 정리되어 올라갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사투리는 알아듣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "받아 적을 때 말투를 표준어로 바꾸지 않습니다. 알아듣기 어려운 곳은 표시해 두고 가족이 그 자리만 고칠 수 있으며, 원본 음성은 손대지 않고 보관합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "돈은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지금은 5가정 파일럿 단계라 비용 없이 진행합니다. 유료 운영 여부와 가격은 파일럿에서 무엇이 실제로 도움이 됐는지 확인한 뒤에 정할 예정입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떻게 신청하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가족 구성, 조부모님 연세와 계신 곳, 카카오톡으로 음성 메시지를 보내 보신 적이 있는지를 적어 메일로 보내 주시면 됩니다. 다섯 가정을 먼저 모시고, 함께하게 되면 날짜와 진행 방법을 메일로 안내드립니다."
+          }
+        }
+      ]
     }
   ]
 }
@@ -304,7 +343,7 @@
 <main class="container" id="main">
 
   <section class="hero" aria-labelledby="hero-title">
-    <p class="eyebrow">가족 이야기 보존 실험 · 데모</p>
+    <p class="eyebrow">5가정 파일럿 모집 중 · 2주 · 비용 없음</p>
     <h1 id="hero-title">앱 설치 없이,<br>그냥 카카오톡에 말만 하면 됩니다</h1>
     <p class="intro">
       할머니가 평소처럼 카카오톡으로 음성 메시지를 보내면, AI가 받아 적고 정리해서
@@ -329,8 +368,8 @@
       </li>
     </ol>
     <div class="cta-row">
-      <a class="btn" href="#pilot">5가정 파일럿 체험 신청</a>
-      <span class="btn-note">지금은 파일럿 단계입니다 · 비용 없이 진행</span>
+      <a class="btn" href="#pilot">2주 파일럿 신청하기</a>
+      <span class="btn-note">가정 다섯 곳과 먼저 진행합니다 · 비용 없음</span>
     </div>
   </section>
 
@@ -493,6 +532,10 @@
       <summary>돈은 얼마인가요?</summary>
       <p>지금은 5가정 파일럿 단계라 비용 없이 진행합니다. 유료 운영 여부와 가격은 파일럿에서 무엇이 실제로 도움이 됐는지 확인한 뒤에 정할 예정입니다.</p>
     </details>
+    <details>
+      <summary>어떻게 신청하나요?</summary>
+      <p>아래 파일럿 신청 칸에서 가족 구성, 조부모님 연세와 계신 곳, 카카오톡으로 음성 메시지를 보내 보신 적이 있는지를 적어 메일로 보내 주시면 됩니다. 다섯 가정을 먼저 모시고, 함께하게 되면 날짜와 진행 방법을 메일로 안내드립니다.</p>
+    </details>
   </section>
 
   <section id="pilot" class="pilot" aria-labelledby="pilot-title">
@@ -504,9 +547,15 @@
       <li>걸리는 시간: 하루 5분, 2주</li>
       <li>받는 것: 가족 서재(음성 + 글로 정리), 인쇄용 이야기 책 한 권</li>
     </ul>
+    <p><b>신청할 때 적어 주실 것</b></p>
+    <ul>
+      <li>가족 구성 — 예: 부모님 두 분, 자녀와 손주</li>
+      <li>조부모님 연세와 계신 곳</li>
+      <li>카카오톡으로 음성 메시지를 보내 보신 적이 있는지</li>
+    </ul>
     <div class="cta-row">
-      <a class="btn" href="https://www.ventureoracle.kr/contact">파일럿 참여 문의</a>
-      <span class="btn-note">만든 사람: <a href="https://www.ventureoracle.kr/about/ethan-cho">조여준 (Ethan Cho)</a></span>
+      <a class="btn" href="mailto:ethancho12@gmail.com?subject=%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%82%98%EB%AC%B4%202%EC%A3%BC%20%ED%8C%8C%EC%9D%BC%EB%9F%BF%20%EC%8B%A0%EC%B2%AD&amp;body=%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%82%98%EB%AC%B4%202%EC%A3%BC%20%ED%8C%8C%EC%9D%BC%EB%9F%BF%EC%9D%84%20%EC%8B%A0%EC%B2%AD%ED%95%A9%EB%8B%88%EB%8B%A4.%0A%0A1%29%20%EA%B0%80%EC%A1%B1%20%EA%B5%AC%EC%84%B1%20%28%EC%98%88%3A%20%EB%B6%80%EB%AA%A8%EB%8B%98%20%EB%91%90%20%EB%B6%84%2C%20%EC%9E%90%EB%85%80%EC%99%80%20%EC%86%90%EC%A3%BC%29%0A2%29%20%EC%A1%B0%EB%B6%80%EB%AA%A8%EB%8B%98%20%EC%97%B0%EC%84%B8%EC%99%80%20%EA%B3%84%EC%8B%A0%20%EA%B3%B3%0A3%29%20%EC%A1%B0%EB%B6%80%EB%AA%A8%EB%8B%98%EC%9D%B4%20%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%EC%9C%BC%EB%A1%9C%20%EC%9D%8C%EC%84%B1%20%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC%20%EB%B3%B4%EB%82%B4%20%EB%B3%B4%EC%8B%A0%20%EC%A0%81%EC%9D%B4%20%EC%9E%88%EB%8A%94%EC%A7%80%0A4%29%202%EC%A3%BC%20%EB%8F%99%EC%95%88%20%ED%95%98%EB%A3%A8%205%EB%B6%84%EC%AF%A4%20%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A5%BC%20%EB%82%A8%EA%B8%B8%20%EC%88%98%20%EC%9E%88%EB%8A%94%EC%A7%80%0A%0A%EB%B3%B4%EB%82%B4%20%EC%A3%BC%EC%8B%A0%20%EB%82%B4%EC%9A%A9%EC%9D%80%20%ED%8C%8C%EC%9D%BC%EB%9F%BF%20%EA%B2%80%ED%86%A0%EC%99%80%20%EC%95%88%EB%82%B4%EC%97%90%EB%A7%8C%20%EC%94%81%EB%8B%88%EB%8B%A4.">신청 메일 쓰기</a>
+      <span class="btn-note">보내 주신 내용은 파일럿 검토에만 씁니다 · 만든 사람: <a href="https://www.ventureoracle.kr/about/ethan-cho">조여준 (Ethan Cho)</a></span>
     </div>
   </section>
 
@@ -514,7 +563,7 @@
 
 <footer>
   <p>이야기나무 · 한국형 가족 이야기 보존 실험 · <a href="https://www.ventureoracle.kr/building">VentureOracle 독립 프로젝트</a></p>
-  <p style="font-size:.8rem">이 페이지는 데모입니다. 화면의 이야기와 인물은 예시이며, 실제 서비스는 파일럿에서 확정됩니다.</p>
+  <p style="font-size:.8rem">화면의 이야기와 인물은 예시입니다. 파일럿에서는 가족이 실제로 보낸 카카오톡 음성으로 서재를 만듭니다.</p>
 </footer>
 
 <script>
