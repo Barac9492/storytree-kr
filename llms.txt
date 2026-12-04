@@ -4,7 +4,7 @@
 
 - URL: https://storytree-kr.vercel.app/
 - 소스: https://github.com/Barac9492/storytree-kr
-- 만든 사람: 조여준 (Ethan Cho), 더벤처스(TheVentures) CIO·파트너
+- 만든 사람: 조여준 (Ethan Cho), VC · 창업자/빌더
 - 만든 사람 프로필(정본): https://www.ventureoracle.kr/about/ethan-cho
 - 만든 사람 엔티티: https://www.ventureoracle.kr/about/ethan-cho#person
 - 제품 소개 페이지: https://www.ventureoracle.kr/building/storytree
@@ -30,7 +30,7 @@
 
 ## 사실
 - 2026년 12월 기준 공개된 것은 정적 데모입니다. 실제 카카오톡 연동, 음성 전사, 가족 초대·권한·보관 정책은 아직 구현·검증 전이며, 화면의 이야기는 예시입니다.
-- VentureOracle의 독립 제품 실험이며, 더벤처스의 펀드나 투자 판단과는 무관합니다.
+- VentureOracle의 독립 제품 실험이며, 특정 운용 펀드나 투자 판단과는 무관합니다.
 - 문의: https://www.ventureoracle.kr/contact
 
 ## 다른 제품 실험
