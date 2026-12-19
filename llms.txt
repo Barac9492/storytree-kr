@@ -31,7 +31,7 @@
 ## 사실
 - 2026년 12월 기준 공개된 것은 정적 데모입니다. 실제 카카오톡 연동, 음성 전사, 가족 초대·권한·보관 정책은 아직 구현·검증 전이며, 화면의 이야기는 예시입니다.
 - VentureOracle의 독립 제품 실험이며, 특정 운용 펀드나 투자 판단과는 무관합니다.
-- 문의: https://www.ventureoracle.kr/contact
+- 문의·파일럿 신청: https://storytree-kr.vercel.app/#pilot
 
 ## 다른 제품 실험
 - VentureOracle: https://www.ventureoracle.kr/
